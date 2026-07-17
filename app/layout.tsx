@@ -6,6 +6,8 @@ export const metadata: Metadata = {
   description: "一场有元素伙伴陪伴的六个月 AI 学习冒险。",
 };
 
+export const dynamic = "force-static";
+
 export default function RootLayout({
   children,
 }: Readonly<{

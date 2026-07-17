@@ -3,6 +3,8 @@
 import type { ChangeEvent } from "react";
 import { useEffect, useMemo, useRef, useState } from "react";
 
+export const dynamic = "force-static";
+
 type ElementType = "fire" | "water";
 type Mood = "guard" | "happy" | "sleepy" | "sleeping" | "surprised" | "shy" | "drinking" | "reading";
 type View = "welcome" | "map" | "world" | "archive";
